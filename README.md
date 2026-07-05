@@ -56,15 +56,16 @@ SPOTIFYWEBSITE/
 │   ├── love_mood/
 │   ├── sleep_songs/
 │   ├── uplifting_mood/
-│   └── ...
+│   ├── ...
+│   └── .htaccess
 │
 ├── index.html
 ├── style.css
 ├── utility.css
 ├── script.js
 ├── favicon.ico
-├── .htaccess
 ├── .gitignore
+├── .gitattributes
 ├── LICENSE
 └── README.md
 ```
